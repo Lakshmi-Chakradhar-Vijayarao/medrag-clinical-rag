@@ -1,3 +1,5 @@
+> **Status (Nov 2026): early portfolio build (Dec 2025), archived.** Built before my research practice (held-out evaluation, baselines first). The figures "+31% terminology recall", "−34% hallucination rate" and "sub-second P95" are not backed by measurements in this repository, and the verifier fails open on a parse error. Not for clinical use. Current research: [Lakshmi-Chakradhar-Vijayarao](https://github.com/Lakshmi-Chakradhar-Vijayarao).
+
 
 # MedRAG: Clinical Retrieval-Augmented Generation with Hallucination Mitigation
 
